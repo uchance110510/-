@@ -1,0 +1,51 @@
+{
+  "name": "library-tree-explorer-ai",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "workspaces": [
+    "server"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint . && oxlint",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "preview": "vite preview",
+    "server:dev": "npm run dev --workspace @libramind/server",
+    "server:build": "npm run build --workspace @libramind/server",
+    "server:typecheck": "npm run typecheck --workspace @libramind/server",
+    "server:lint": "npm run lint --workspace @libramind/server",
+    "prisma:generate": "npm run prisma:generate --workspace @libramind/server",
+    "prisma:seed": "npm run prisma:seed --workspace @libramind/server",
+    "prisma:migrate": "npm run prisma:migrate --workspace @libramind/server"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.110.9",
+    "@tailwindcss/vite": "^4.3.3",
+    "framer-motion": "^12.42.2",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-icons": "^5.7.0",
+    "tailwindcss": "^4.3.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.13.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.4",
+    "eslint": "^10.8.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.3",
+    "oxlint": "^1.71.0",
+    "prettier": "^3.9.6",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.65.0",
+    "vite": "^8.1.1",
+    "vitest": "^4.1.10"
+  }
+}
